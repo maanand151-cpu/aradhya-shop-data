@@ -4,7 +4,7 @@
     "name": "Hunk Chocolate",
     "price": "₹5",
     "category": "Grocery",
-    "image": "https://i.ibb.co/example.jpg",
+    "image": "https://i.ibb.co/3T0Qx5k/hunk.jpg",
     "description": "Tasty chocolate"
   },
   {
@@ -12,7 +12,7 @@
     "name": "Cotton Shirt",
     "price": "₹450",
     "category": "Clothing",
-    "image": "https://i.ibb.co/example2.jpg",
+    "image": "https://i.ibb.co/2kR7YhQ/shirt.jpg",
     "description": "Comfortable cotton shirt"
   }
 ]
