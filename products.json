@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Hunk Chocolate",
+    "price": "₹5",
+    "category": "Grocery",
+    "image": "https://i.ibb.co/example.jpg",
+    "description": "Tasty chocolate"
+  },
+  {
+    "id": 2,
+    "name": "Cotton Shirt",
+    "price": "₹450",
+    "category": "Clothing",
+    "image": "https://i.ibb.co/example2.jpg",
+    "description": "Comfortable cotton shirt"
+  }
+]
